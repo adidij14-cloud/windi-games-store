@@ -1,5 +1,5 @@
 {
- "server": "",
+ "server": "https://windi-games.adijerushalmy.workers.dev",
  "games": [
   {
    "id": "rom",
