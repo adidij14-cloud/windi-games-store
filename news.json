@@ -1,0 +1,32 @@
+[
+ {
+  "date": "2026-12-29",
+  "title": "The store has a new look",
+  "text": "Holiday looks, collections, badges, a points shop, screenshots with F12 and a big picture mode for a controller.",
+  "game": "",
+  "he": {
+   "title": "החנות במראה חדש",
+   "text": "מראה שמתחלף לפי החגים, אוספים, תגים, חנות נקודות, צילומי מסך עם F12 ומסך גדול לשלט."
+  }
+ },
+ {
+  "date": "2026-12-29",
+  "title": "Island Defense is out, and it is free",
+  "text": "Five waves, three towers and one castle. Play it here or on itch.io.",
+  "game": "island",
+  "he": {
+   "title": "Island Defense יצא, והוא בחינם",
+   "text": "חמישה גלים, שלושה מגדלים וטירה אחת. משחקים כאן או ב-itch.io."
+  }
+ },
+ {
+  "date": "2026-12-29",
+  "title": "Rom is next",
+  "text": "A flight simulator with 13 aircraft, a flight school and an airline to run. It is getting its last checks.",
+  "game": "rom",
+  "he": {
+   "title": "הבא בתור: Rom",
+   "text": "סימולטור טיסה עם 13 מטוסים, בית ספר לטיסה וחברת תעופה לנהל. הוא בבדיקות אחרונות."
+  }
+ }
+]

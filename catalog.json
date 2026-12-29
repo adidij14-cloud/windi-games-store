@@ -4,7 +4,7 @@
   {
    "id": "rom",
    "name": "Rom",
-   "line": "Israeli flight simulator. Take off, land, build an airline.",
+   "line": "Flight simulator. Take off, land, build an airline.",
    "desc": "Free flight, missions and jobs, 13 aircraft, an upgrade shop, a control tower, a flight school and play with friends.",
    "bytes": 30375811,
    "sha": "ce1d2762a12fd5c12423324387715979e597d85900a8769947f59e53c16becc5",
