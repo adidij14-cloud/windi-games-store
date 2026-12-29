@@ -1,3 +1,3 @@
 # Windi Games
 
-הקבצים כאן נעולים. מורידים את המשחקים דרך Windi Games Launcher, שנמצא תחת Releases.
+The files here are locked. Get the games through the Windi Games Launcher, found under Releases.

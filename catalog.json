@@ -3,21 +3,21 @@
  "games": [
   {
    "id": "rom",
-   "name": "רום",
-   "line": "סימולטור טיסה ישראלי. ממריאים, נוחתים, ובונים חברת תעופה.",
-   "desc": "טיסה חופשית, משימות ועבודות, 13 מטוסים, חנות שדרוגים, פקח טיסה, בית ספר לטיסה ומשחק עם חברים. מתחילים ב\"לטוס\" ומשם הכל פתוח.",
-   "bytes": 30302716,
-   "sha": "c1bb5b7cedf050530c541832d240748948bd2d7a0fa09e09c4e839905ab56727",
+   "name": "Rom",
+   "line": "Israeli flight simulator. Take off, land, build an airline.",
+   "desc": "Free flight, missions and jobs, 13 aircraft, an upgrade shop, a control tower, a flight school and play with friends.",
+   "bytes": 30375811,
+   "sha": "ce1d2762a12fd5c12423324387715979e597d85900a8769947f59e53c16becc5",
    "parts": [
     {
-     "f": "rom-c1bb5b7c.1",
-     "sha": "ef6c11ccd43e9353b2faaa0d62ca96f76f9d2fb6760d77358904a12d0110b75d",
+     "f": "rom-ce1d2762.1",
+     "sha": "8634551b308eedae23dcad791ff43816f8daeb3a515d86f4a15179cd140909fa",
      "n": 20000000
     },
     {
-     "f": "rom-c1bb5b7c.2",
-     "sha": "d69d973b35b1b358eb24a68e712bff179fb881c426325c0154b8894cc158663d",
-     "n": 10302716
+     "f": "rom-ce1d2762.2",
+     "sha": "cdf343c623996ac756d706b850ad41f1f96bf88bcba3de19ed792c32a905ccc8",
+     "n": 10375811
     }
    ],
    "pic": "",
@@ -27,22 +27,23 @@
   },
   {
    "id": "island",
-   "name": "הגנת האי",
-   "line": "מפלצות יוצאות מהפורטל. תבנה מגדלים ותשמור על הטירה.",
-   "desc": "מגדלים על הדשא, חמישה גלים וטירה אחת. גוררים כדי לסובב את האי ומקישים על משבצת כדי לבנות.",
-   "bytes": 165940,
-   "sha": "d2234b85f62cc8f11d33bc668f99a3d4c65720f5ea17cbaeba258b64cac7cacd",
+   "name": "Island Defense",
+   "line": "Monsters come out of the portal. Build towers, guard the castle.",
+   "desc": "Towers on the grass, five waves, one castle. Drag to turn the island, click a tile to build.",
+   "bytes": 171167,
+   "sha": "8df5e3c91e61d6f949f900f2a7401cafb687f5ee2d3de01be53ce2ba8a85afe4",
    "parts": [
     {
-     "f": "island-d2234b85.1",
-     "sha": "d2234b85f62cc8f11d33bc668f99a3d4c65720f5ea17cbaeba258b64cac7cacd",
-     "n": 165940
+     "f": "island-8df5e3c9.1",
+     "sha": "8df5e3c91e61d6f949f900f2a7401cafb687f5ee2d3de01be53ce2ba8a85afe4",
+     "n": 171167
     }
    ],
    "pic": "",
-   "price": null,
+   "price": 0,
    "link": "",
-   "itch": ""
+   "itch": "",
+   "key": "51d536ff35cc1a1244af03f5421acc07ecc0e3ba029bd5612260dce917ee169f"
   }
  ]
 }
