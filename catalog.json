@@ -44,6 +44,27 @@
    "link": "",
    "itch": "",
    "key": "51d536ff35cc1a1244af03f5421acc07ecc0e3ba029bd5612260dce917ee169f"
+  },
+  {
+   "id": "d988938b1a8b5",
+   "name": "windi8080",
+   "line": "טסט",
+   "desc": "עםןאעט",
+   "by": "Steam 1685",
+   "ver": "",
+   "bytes": 2586503,
+   "sha": "f34f3fd67ca154e2dbb4aaa25f2bd58120396305bb9b676fdbf50b22198a55d5",
+   "parts": [
+    {
+     "f": "d988938b1a8b5-f34f3fd6.1",
+     "sha": "f34f3fd67ca154e2dbb4aaa25f2bd58120396305bb9b676fdbf50b22198a55d5",
+     "n": 2586503
+    }
+   ],
+   "pic": "d988938b1a8b5-3af40b5f.jpg",
+   "price": 0,
+   "link": "https://windigames.itch.io/island-defense",
+   "itch": "1"
   }
  ]
 }
