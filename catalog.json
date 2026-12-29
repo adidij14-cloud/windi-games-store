@@ -7,23 +7,24 @@
    "line": "Flight simulator. Take off, land, build an airline.",
    "desc": "Free flight, missions and jobs, 13 aircraft, an upgrade shop, a control tower, a flight school and play with friends.",
    "bytes": 30375811,
-   "sha": "ce1d2762a12fd5c12423324387715979e597d85900a8769947f59e53c16becc5",
+   "sha": "aaf7d061da17d2281ea703da3f72d0d8c0599fe6b16d69e50c347f799b8b53b9",
    "parts": [
     {
-     "f": "rom-ce1d2762.1",
-     "sha": "8634551b308eedae23dcad791ff43816f8daeb3a515d86f4a15179cd140909fa",
+     "f": "rom-aaf7d061.1",
+     "sha": "66571f72179a273e3a37e7f85e7d83412a7eb64da29e1009408c10a2582a8c87",
      "n": 20000000
     },
     {
-     "f": "rom-ce1d2762.2",
-     "sha": "cdf343c623996ac756d706b850ad41f1f96bf88bcba3de19ed792c32a905ccc8",
+     "f": "rom-aaf7d061.2",
+     "sha": "ff0b958933bf9f998fedc2193d112d995be3895c946b76aeadf30b527f0bf023",
      "n": 10375811
     }
    ],
    "pic": "",
-   "price": null,
+   "price": 0,
    "link": "",
-   "itch": ""
+   "itch": "",
+   "key": "b435492575ad3f983bb3a1b3fcf7247812a6359ead16d33f7feccafb91d62266"
   },
   {
    "id": "island",
