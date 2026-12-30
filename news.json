@@ -1,6 +1,16 @@
 [
  {
   "date": "2026-12-30",
+  "title": "Doshi's Last Live is out, and it is free for now",
+  "text": "A horror game: one camera, one empty hospital, three fuses. Alone or with up to 4 players. Contains blood and jump scares.",
+  "game": "lastlive",
+  "he": {
+   "title": "הלייב האחרון של דושי יצא, ובינתיים הוא בחינם",
+   "text": "משחק אימה: מצלמה אחת, בית חולים נטוש ושלושה נתיכים. לבד או עד 4 שחקנים. יש דם והבהלות."
+  }
+ },
+ {
+  "date": "2026-12-30",
   "title": "Rom is out, and it is free for now",
   "text": "A flight simulator with 13 aircraft, a flight school, a control tower and an airline to run. Install it from the store.",
   "game": "rom",

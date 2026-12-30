@@ -27,6 +27,26 @@
    "key": "b435492575ad3f983bb3a1b3fcf7247812a6359ead16d33f7feccafb91d62266"
   },
   {
+   "id": "lastlive",
+   "name": "Doshi's Last Live",
+   "line": "A live stream from an empty hospital. Find three fuses and get out.",
+   "desc": "First person horror. Hide in lockers, watch the cameras, spend your donations in the shop, alone or with up to 4 players. Contains blood, jump scares and flashing light. An unofficial fan game.",
+   "bytes": 6551531,
+   "sha": "6b88ebc53c572cff301a2721ac7244f1eff22e07ce735747a0fb454c7fc0712d",
+   "parts": [
+    {
+     "f": "lastlive-6b88ebc5.1",
+     "sha": "6b88ebc53c572cff301a2721ac7244f1eff22e07ce735747a0fb454c7fc0712d",
+     "n": 6551531
+    }
+   ],
+   "pic": "lastlive-ada7dc6d.jpg",
+   "price": 0,
+   "link": "",
+   "itch": "",
+   "key": "adbc776e9cd704d2ec6e39d9ec15c65fe4ba7ed49eca1dda959d41c5866d42b8"
+  },
+  {
    "id": "island",
    "name": "Island Defense",
    "line": "Monsters come out of the portal. Build towers, guard the castle.",
